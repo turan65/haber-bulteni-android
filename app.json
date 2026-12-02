@@ -1,0 +1,22 @@
+{
+  "expo": {
+    "name": "HABER BÜLTENİ",
+    "slug": "haber-bulteni",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "userInterfaceStyle": "light",
+    "splash": {
+      "backgroundColor": "#102C50"
+    },
+    "ios": {
+      "supportsTablet": true,
+      "bundleIdentifier": "com.haberbulteni.app"
+    },
+    "android": {
+      "package": "com.haberbulteni.app",
+      "adaptiveIcon": {
+        "backgroundColor": "#102C50"
+      }
+    }
+  }
+}
